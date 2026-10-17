@@ -1,0 +1,29 @@
+
+# Compiled executables and object files
+*.exe
+*.obj
+*.o
+*.out
+
+# CUDA compilation outputs
+*.cubin
+*.fatbin
+*.ptx
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
