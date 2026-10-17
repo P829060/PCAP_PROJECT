@@ -106,4 +106,4 @@ The CPU and CUDA implementations, output-correctness checks, preliminary quality
 
 ## Author
 
-Add your name here.
+Prateek, Dhrithi and Sameeksha
